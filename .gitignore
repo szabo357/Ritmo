@@ -1,0 +1,17 @@
+server/routers/__pycache__/ws.cpython-313.pyc
+server/routers/__pycache__/streaming.cpython-313.pyc
+server/routers/__pycache__/admin.cpython-313.pyc
+server/__pycache__/ws_manager.cpython-313.pyc
+server/__pycache__/websockets.cpython-313.pyc
+server/__pycache__/schemas.cpython-313.pyc
+server/__pycache__/models.cpython-313.pyc
+server/__pycache__/main.cpython-313.pyc
+server/__pycache__/database.cpython-313.pyc
+server/__pycache__/crud.cpython-313.pyc
+server/ritmo.db
+Especificaciones Técnicas_App de Mensajería.md
+Especificaciones Técnicas_ Simulador de Pagos NFC.md
+Especificaciones Técnicas_ Reproductor MP3.md
+Especificaciones Técnicas_ Contador de Pasos.md
+Especificaciones Técnicas_ App de Pedidos.md
+.env
